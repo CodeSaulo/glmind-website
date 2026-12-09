@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Administración · GL Minds</title>
+<link rel="icon" href="/assets/img/logo-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/admin/admin.css">
+<script src="/admin/admin.js" defer></script>
+</head>
+<body>
+<main id="login" class="login" hidden>
+  <form id="login-form" class="login-card" autocomplete="on">
+    <img src="/assets/img/logo-mark.svg" alt="" width="44" height="44">
+    <p class="eyebrow">GL Minds</p>
+    <h1>Administración</h1>
+    <p class="muted">Acceso privado. Solo la cuenta de administrador de GL Minds puede entrar.</p>
+    <label>Correo<input id="login-email" type="email" autocomplete="username" required></label>
+    <label>Contraseña<input id="login-password" type="password" autocomplete="current-password" required></label>
+    <p id="login-error" class="error" role="alert" hidden></p>
+    <button class="btn primary" id="login-button">Entrar</button>
+  </form>
+</main>
+
+<div id="app" hidden>
+  <header class="top">
+    <div class="brand"><img src="/assets/img/logo-mark.svg" alt="" width="32" height="32"><span>GL Minds <b>Administración</b></span></div>
+    <div class="top-actions">
+      <span id="who" class="muted small"></span>
+      <button class="btn ghost" id="refresh" type="button">Actualizar</button>
+      <button class="btn ghost" id="logout" type="button">Salir</button>
+    </div>
+  </header>
+
+  <section class="wrap">
+    <p id="notice" class="notice" role="status" hidden></p>
+    <div class="tiles" id="tiles"></div>
+
+    <div class="list-head">
+      <h2>Clientes de GL Minds One</h2>
+      <label class="check"><input type="checkbox" id="show-demos"> Mostrar demos</label>
+    </div>
+    <div id="clients" class="clients"></div>
+  </section>
+</div>
+
+<dialog id="detail">
+  <form method="dialog" class="dialog-close"><button class="btn ghost" aria-label="Cerrar">✕</button></form>
+  <div id="detail-body"></div>
+</dialog>
+</body>
+</html>
