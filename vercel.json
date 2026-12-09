@@ -2,6 +2,7 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
+    { "source": "/((?!admin/|assets/).*)", "has": [{ "type": "host", "value": "admin.glminds.com" }], "destination": "/admin/", "permanent": false },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/aviso-de-privacidad.html", "destination": "/aviso-de-privacidad/", "permanent": true },
     { "source": "/terminos.html", "destination": "/terminos/", "permanent": true }
@@ -20,6 +21,14 @@
     {
       "source": "/assets/(.*)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+    },
+    {
+      "source": "/admin/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" },
+        { "key": "Cache-Control", "value": "no-cache" },
+        { "key": "Content-Security-Policy", "value": "default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src https://xjbftujdwucruhhxzljb.supabase.co; base-uri 'none'; form-action 'self'; frame-ancestors 'none'" }
+      ]
     }
   ]
 }
