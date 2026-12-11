@@ -2,4 +2,4 @@
 2:I[39756,["/app/_next/static/chunks/08vxj0~pqr6zp.js","/app/_next/static/chunks/0dbhjjzl8qfwv.js"],"default"]
 3:I[37457,["/app/_next/static/chunks/08vxj0~pqr6zp.js","/app/_next/static/chunks/0dbhjjzl8qfwv.js"],"default"]
 4:[]
-0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"Gymw1MCmVwRDlfeyYBa--"}
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"0oabyh6Ea-EW26L30tikr"}
