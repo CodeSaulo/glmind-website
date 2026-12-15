@@ -1,0 +1,142 @@
+<!--meta
+title: GL Minds Farma | Software de punto de venta e inventario para farmacias
+description: Punto de venta, inventario por lote, alertas de caducidad y de producto por terminarse para farmacias en México. Funciona con lector de código de barras o con tu celular. Prueba la demo gratis.
+og_title: GL Minds Farma · Tu farmacia sin caducados ni faltantes
+path: /farma/
+nav: farma
+priority: 0.9
+faq: auto
+schema: {"@context":"https://schema.org","@type":"SoftwareApplication","name":"GL Minds Farma","applicationCategory":"BusinessApplication","applicationSubCategory":"Software para farmacias","operatingSystem":"Web","url":"https://www.glminds.com/farma/","description":"Punto de venta, inventario por lote, alertas de caducidad y de producto por terminarse para farmacias.","publisher":{"@id":"https://www.glminds.com/#org"}}
+-->
+<section class="one-hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="crumbs"><a href="/">GL Minds</a> / <a href="/#productos">Productos</a> / GL Minds Farma</p>
+      <h1>Tu farmacia sin caducados ni faltantes.</h1>
+      <p class="lead" style="margin-top:24px;font-size:var(--step-1);line-height:1.5;color:var(--ink-2);max-width:36ch">Vende con lector de código de barras, controla tu inventario por lote y recibe aviso antes de que algo caduque o se termine.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#demo">Probar la demo gratis {{i:arrow}}</a>
+        <a class="btn btn-line" href="https://wa.me/{{WA}}?text=Hola%2C%20quiero%20GL%20Minds%20Farma%20para%20mi%20farmacia." rel="noopener">{{wa}} Quiero mi cuenta</a>
+      </div>
+      <ul class="hero-notes">
+        <li>{{i:check}} Sin instalar nada</li>
+        <li>{{i:check}} Con lector o con tu celular</li>
+        <li>{{i:check}} Cargamos tu inventario</li>
+      </ul>
+    </div>
+    <div class="app-mock" aria-hidden="true" style="box-shadow:0 30px 60px -30px rgba(16,35,31,.35)">
+      <div class="app-bar"><i></i><i></i><i></i><span>Farmacia San Rafael · Alertas</span></div>
+      <div class="app-body">
+        <div class="app-stats"><div><b>$8,940</b><small>vendido hoy</small></div><div><b>7</b><small>por terminarse</small></div><div><b>4</b><small>por caducar</small></div></div>
+        <div class="app-row"><time>Lote</time><span><strong>Amoxicilina 500 mg</strong><small>L25E112 · 6 cajas</small></span><span class="pill off">Caducado</span></div>
+        <div class="app-row"><time>15 d</time><span><strong>Metformina 850 mg</strong><small>L25O142 · 8 cajas</small></span><span class="pill off">Por caducar</span></div>
+        <div class="app-row"><time>Stock</time><span><strong>Loperamida 2 mg</strong><small>Quedan 3 · mínimo 10</small></span><span class="pill wait">Por terminarse</span></div>
+        <div class="app-row"><time>Stock</time><span><strong>Salbutamol inhalador</strong><small>Quedan 0 · mínimo 6</small></span><span class="pill wait">Agotado</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section on-white" id="demo" aria-labelledby="t-demo">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Pruébalo sin registrarte</span>
+      <h2 id="t-demo">Atiende una farmacia de ejemplo</h2>
+      <p>Haz una venta, escanea un producto, registra una factura de tu proveedor o carga productos desde Excel. Los datos son ficticios, así que puedes probar todo.</p>
+    </div>
+    <div class="demo-pick">
+      <article class="demo-card">
+        <span class="svc-icon">{{i:pill}}</span>
+        <h3>Farmacia de barrio</h3>
+        <small>Farmacia San Rafael · Sucursal Centro</small>
+        <p>26 productos con lotes y caducidades, una semana de ventas y alertas reales para atender.</p>
+        <ul><li>{{i:check}} Venta con lector o cámara del celular</li><li>{{i:check}} Alertas de caducidad y de stock</li><li>{{i:check}} Pedido sugerido para tu proveedor</li></ul>
+        <a class="btn btn-primary" href="/farma/demo/">Entrar a la demo {{i:arrow}}</a>
+      </article>
+      <article class="demo-card">
+        <span class="svc-icon">{{i:rx}}</span>
+        <h3>¿Ya usas GL Minds One?</h3>
+        <small>Plan Integrado · consultorio con farmacia</small>
+        <p>La receta que el doctor escribe en la consulta llega a la farmacia lista para surtir. Sin volver a capturar nada.</p>
+        <ul><li>{{i:check}} Recetas de One en la farmacia</li><li>{{i:check}} Existencia visible al surtir</li><li>{{i:check}} Cobro en la misma caja</li></ul>
+        <a class="btn btn-line" href="/farma/demo/#recetas">Ver recetas en la demo {{i:arrow}}</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t-func">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Funciones</span>
+      <h2 id="t-func">Todo lo que pasa en el mostrador, en orden</h2>
+    </div>
+    <div class="feat-grid">
+      <div>{{i:cart}}<strong>Punto de venta</strong><span>Escanea, cobra en efectivo o tarjeta y calcula el cambio. Cada venta descuenta el inventario al momento.</span></div>
+      <div>{{i:barcode}}<strong>Lector de código de barras</strong><span>Funciona con cualquier lector USB o Bluetooth. Lo conectas y escaneas, sin instalar programas.</span></div>
+      <div>{{i:camera}}<strong>O escanea con tu celular</strong><span>Si no tienes lector, la cámara del teléfono lee el código desde el navegador.</span></div>
+      <div>{{i:box}}<strong>Inventario por lote</strong><span>Cada entrada guarda su lote y caducidad. Al vender sale primero lo que caduca antes.</span></div>
+      <div>{{i:alert}}<strong>Alertas de caducidad</strong><span>Ves lo que caduca en 30 y 90 días. Lo caducado se bloquea en caja para que no se venda.</span></div>
+      <div>{{i:bell}}<strong>Producto por terminarse</strong><span>Defines un mínimo por producto y te avisa cuando baja de ahí, antes de quedarte sin nada.</span></div>
+      <div>{{wa}}<strong>Pedido sugerido</strong><span>Arma el pedido con lo que se está terminando y mándalo a tu proveedor por WhatsApp.</span></div>
+      <div>{{i:rx}}<strong>Medicamentos con receta</strong><span>Los antibióticos y productos controlados piden confirmar la receta antes de cobrar.</span></div>
+      <div>{{i:upload}}<strong>Carga desde Excel</strong><span>Pega tu lista de productos desde Excel y queda cargada en minutos, con existencias y caducidades.</span></div>
+      <div>{{i:chart}}<strong>Reportes</strong><span>Ventas por día, utilidad estimada, productos más vendidos y valor de tu inventario.</span></div>
+      <div>{{i:file}}<strong>Ingreso de mercancía</strong><span>Captura la factura del proveedor y te avisa si te mandan algo con caducidad corta.</span></div>
+      <div>{{i:phone}}<strong>En computadora o celular</strong><span>Úsalo en la caja, en la tableta o en tu teléfono para revisar desde donde estés.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section on-white" id="planes" aria-labelledby="t-planes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">Planes</span>
+      <h2 id="t-planes">Un plan para cada farmacia</h2>
+      <p>Te armamos una cotización según el tamaño de tu farmacia, tus sucursales y cuántas personas la usan. Pago mes a mes, sin contrato forzoso.</p>
+    </div>
+    <div class="founder">{{i:gift}}<span><strong>Programa fundador · primeras 10 farmacias</strong>Carga inicial de tu inventario sin costo, primer mes gratis y tu precio se queda igual mientras sigas con nosotros.</span></div>
+    <div class="prices">
+      <article class="price">
+        <h3>Básico</h3><p class="for">Para controlar tu inventario</p>
+        <ul><li>{{i:check}} Alta de productos con código de barras</li><li>{{i:check}} Inventario y existencias</li><li>{{i:check}} Alertas de producto por terminarse</li><li>{{i:check}} Carga desde Excel</li><li>{{i:check}} Soporte por WhatsApp</li></ul>
+        <a class="btn btn-line" href="https://wa.me/{{WA}}?text=Hola%2C%20quiero%20cotizar%20el%20plan%20B%C3%A1sico%20de%20GL%20Minds%20Farma." rel="noopener">{{wa}} Cotizar Básico</a>
+      </article>
+      <article class="price rec">
+        <h3>Pro</h3><p class="for">Para vender y no perder por caducidad</p>
+        <ul><li>{{i:check}} Todo lo de Básico</li><li>{{i:check}} Punto de venta con lector o celular</li><li>{{i:check}} Lotes y alertas de caducidad</li><li>{{i:check}} Pedido sugerido al proveedor</li><li>{{i:check}} Reportes de ventas e inventario</li></ul>
+        <a class="btn btn-primary" href="https://wa.me/{{WA}}?text=Hola%2C%20quiero%20cotizar%20el%20plan%20Pro%20de%20GL%20Minds%20Farma." rel="noopener">{{wa}} Cotizar Pro</a>
+      </article>
+      <article class="price">
+        <h3>Integrado</h3><p class="for">Consultorio con farmacia</p>
+        <ul><li>{{i:check}} Todo lo de Pro</li><li>{{i:check}} Conectado a GL Minds One</li><li>{{i:check}} Recetas del consultorio listas para surtir</li><li>{{i:check}} Acompañamiento prioritario</li></ul>
+        <a class="btn btn-line" href="https://wa.me/{{WA}}?text=Hola%2C%20quiero%20cotizar%20el%20plan%20Integrado%20de%20GL%20Minds%20Farma." rel="noopener">{{wa}} Cotizar Integrado</a>
+      </article>
+    </div>
+    <p class="price-foot">El plan Integrado requiere una cuenta de GL Minds One. Lector de código de barras e impresora de tickets no incluidos; te recomendamos cuáles comprar.</p>
+  </div>
+</section>
+
+<section class="section on-white" id="preguntas" aria-labelledby="t-faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="section-head"><span class="kicker">Preguntas frecuentes</span><h2 id="t-faq">Antes de empezar</h2></div>
+    <div class="faq">
+      <details><summary>¿Necesito comprar un lector de código de barras?</summary><p>No es obligatorio. Puedes escanear con la cámara de tu celular o buscar por nombre. Si vendes mucho, un lector USB o Bluetooth hace la venta más rápida y cualquiera sirve.</p></details>
+      <details><summary>Tengo cientos de productos, ¿los tengo que capturar uno por uno?</summary><p>No. Puedes pegarlos desde Excel con su precio, existencia, lote y caducidad, o nosotros hacemos la carga inicial por ti.</p></details>
+      <details><summary>¿Cómo funcionan las alertas de caducidad?</summary><p>Cada entrada de mercancía guarda su lote y fecha de caducidad. El sistema te muestra lo que caduca en los próximos 30 y 90 días, y bloquea en caja lo que ya caducó.</p></details>
+      <details><summary>¿Tengo que tener GL Minds One?</summary><p>No. GL Minds Farma funciona por sí solo. Solo el plan Integrado se conecta con One para recibir las recetas del consultorio.</p></details>
+      <details><summary>¿Hay contrato forzoso?</summary><p>No. Pagas mes a mes y puedes cancelar cuando quieras. Si te vas, te entregamos tu información.</p></details>
+      <details><summary>¿Quién me ayuda si tengo un problema?</summary><p>Nuestro equipo, directo por WhatsApp o correo.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section on-night" aria-labelledby="t-cta">
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:28px;align-items:center;justify-content:space-between">
+    <div style="max-width:620px">
+      <h2 id="t-cta">Pruébalo con tus productos</h2>
+      <p style="margin-top:14px;color:#a9bdb6;font-size:var(--step-1);line-height:1.5">Mándanos tu lista en Excel y te mostramos tu farmacia funcionando en una llamada de 15 minutos.</p>
+    </div>
+    <a class="btn btn-light" href="https://wa.me/{{WA}}?text=Hola%2C%20quiero%20una%20cuenta%20de%20prueba%20de%20GL%20Minds%20Farma." rel="noopener">{{wa}} Quiero mi cuenta de prueba</a>
+  </div>
+</section>
